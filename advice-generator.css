@@ -1,0 +1,160 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif
+}
+
+body{
+  background-color: hsl(218 19% 23%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+}
+
+.parent-div{
+  min-height: 11em;
+  min-width: 20em;
+  background-color: hsl(218, 23%, 16%);
+  border-radius: 0.5em;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  position: relative;
+}
+
+.btn{
+  position: absolute;
+  top: 10rem;
+}
+
+.loader-image{
+  position: absolute;
+  top: 7.5rem;
+  
+}
+
+.loading-spinner{
+  width: 250px;
+}
+
+.line{
+  background-color: white;
+  
+}
+
+.advice-content{
+  color: white;
+  text-align: center;
+  width: 13rem;
+  font-size: 0.9rem;
+  margin-top: -3px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.2rem;
+}
+
+.advice-count{
+  margin-top: 25px;
+  font-size: 0.6rem;
+  color: hsl(150, 100%, 66%);
+}
+
+.dice-image{
+  width: 10px;
+}
+
+.btn{
+  padding: 0.2rem;
+  width: 25px;
+  height: 25px;
+  background-color: hsl(150, 100%, 66%);
+  border: none;
+  border-radius: 12.5px;
+  cursor: pointer;
+}
+
+.btn:hover{
+  
+  box-shadow: 0 0 15px hsla(150, 100%, 66%, 0.7);
+}
+
+.btn:active{
+  box-shadow: 0 0 20px hsla(150, 100%, 66%, 0.7);opacity: 0.5;
+
+}
+
+/*Below is styles for mobile*/
+
+@media (max-width: 600px){
+
+  .btn{
+    padding: 0.5rem;
+    width: 90px;
+    height: 90px;
+    background-color: hsl(150, 100%, 66%);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    position: absolute;
+    top: 22em;
+  }
+
+  .dice-image{
+    width: 37px;
+  }
+
+  .parent-div{
+    min-height: 22em;
+    min-width: 22em;
+    background-color: hsl(218, 23%, 16%);
+    border-radius: 0.5em;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    position: relative;
+    
+  }
+
+  .loader-image{
+    position: absolute;
+    top: 15em;
+  }
+
+  
+.loading-spinner{
+   width: 300px;
+ 
+  }
+  
+
+  .advice-content{
+    color: white;
+    text-align: center;
+    width: 13rem;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8rem;
+  }
+
+  .advice-count{
+    margin-top: 2.5rem;
+    font-size: 0.7rem;
+    color: hsl(150, 100%, 66%);
+    letter-spacing: 0.2rem;
+ }
+
+ .btn:hover{
+    box-shadow: 0 0 15px hsla(150, 100%, 66%, 0.7);
+  }
+
+  .btn:active{
+   box-shadow: 0 0 20px hsla(150, 100%, 66%, 0.7);opacity: 0.5;
+
+  }
+
+}
